@@ -1,0 +1,2 @@
+v1. kemungkinan ruang manajer masih bisa berubah modelnya
+v2. topologi baru, udh vlan sama routing tinggal acl
