@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pemesanan Cafe</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      text-align: center;
+    }
+
+    .menu {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-top: 30px;
+    }
+
+    .item {
+      width: 200px;
+      margin: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      text-align: center;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .item:hover {
+      transform: scale(1.05);
+    }
+
+    .item img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Selamat Datang di Cafe Kami</h1>
+        <h2>Silakan Pilih Minuman Kesukaan Anda</h2>
+        
+        <div class="menu">
+          <div class="item">
+            <img src="americano.jpg" alt="Americano">
+            <h3>Americano</h3>
+            <p>Harga: Rp35.000</p>
+            <button onclick="pesan('Americano')">Pesan</button>
+          </div>
+    
+          <div class="item">
+            <img src="latte.jpg" alt="Latte">
+            <h3>Latte</h3>
+            <p>Harga: Rp45.000</p>
+            <button onclick="pesan('Latte')">Pesan</button>
+          </div>
+    
+          <div class="item">
+            <img src="cappucino.jpg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Harga: $50.000</p>
+            <button onclick="pesan('Cappuccino')">Pesan</button>
+          </div>
+    
+          <div class="item">
+            <img src="espresso.jpg" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Harga: $28.000</p>
+            <button onclick="pesan('Espresso')">Pesan</button>
+          </div>
+        </div>
+      </div>
+
+  <script>
+    function generateRandomString(length) {
+      const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789';
+      let result = '';
+      for (let i = 0; i < length; i++) {
+        result += characters.charAt(Math.floor(Math.random() * characters.length));
+      }
+      return result;
+    }
+
+    function pesan(minuman) {
+      const randomString = generateRandomString(5);
+      alert('Terima kasih! Anda telah memesan ' + minuman + '\nKode Voucher Wifi Anda: ' + randomString + '\nPesanan Anda sedang diproses.');
+    }
+  </script>
+
+</body>
+</html>
