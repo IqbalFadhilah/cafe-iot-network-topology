@@ -16,8 +16,8 @@ The design simulates a three-floor cafe with seven functional areas. Each area s
 | --- | --- |
 | Muhammad Iqbal Fadhilah | Network core: VLAN plan, VLSM addressing, inter-VLAN routing, DHCP/DNS, EIGRP, ACL |
 | Daffa Fakhry Anshori | Web server |
-| Franklin Impianro Turnip | Web server / IoT |
-| Legi Kuswandi | IoT devices |
+| Franklin Impianro Turnip | IoT |
+| Legi Kuswandi | Web server |
 
 The web server and IoT parts are included for completeness; the network configuration was the focus of this work.
 
